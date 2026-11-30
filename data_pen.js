@@ -4,21 +4,36 @@ window.PEN_BIDS = {
  "url": "https://www.pen.go.kr/main/na/ntt/selectNttList.do?mi=30514&bbsId=2407",
  "license": "공개 게시판의 제목·기관명·입찰일시만 담음(본문·첨부 제외). 내용은 반드시 원문에서 확인",
  "period": {
-  "from": "2026-08-28",
-  "to": "2026-11-25"
+  "from": "2026-09-01",
+  "to": "2026-11-26"
  },
  "updateNote": "수집할 때마다 갱신",
- "fetched": "2026-11-26",
- "excludedResults": 39,
+ "fetched": "2026-11-30",
+ "excludedResults": 38,
  "rows": [
   {
-   "no": 7749,
+   "no": 7706,
+   "org": "성모여자고등학교",
+   "cat": 2,
+   "type": "학교입찰",
+   "status": "",
+   "posted": "2026-11-26",
+   "title": "2026학년도 12월~2027년 2월 성모여자고등학교 급식물품 전자입찰(소액수의) 결과",
+   "award": "",
+   "open": "2026-11-25",
+   "openText": "2026.11.25",
+   "price": null,
+   "priceNote": "",
+   "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184811"
+  },
+  {
+   "no": 7704,
    "org": "남산고등학교",
    "cat": 2,
    "type": "학교입찰",
    "status": "",
    "posted": "2026-11-25",
-   "title": "남산고등학교 12~2월 학교 급식 식재료 구매 수의게약 안내공고 결과 알림 &nbsp;",
+   "title": "남산고등학교 12~2월 학교 급식 식재료 구매 수의게약 안내공고 결과 알림",
    "award": "",
    "open": "2026-11-25",
    "openText": "2026.11.25.",
@@ -27,13 +42,13 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184724"
   },
   {
-   "no": 7748,
+   "no": 7703,
    "org": "송도중학교",
    "cat": 2,
    "type": "학교입찰",
    "status": "",
    "posted": "2026-11-25",
-   "title": "송도중학교 바닥보수공사 입찰공고 &nbsp;",
+   "title": "송도중학교 바닥보수공사 입찰공고",
    "award": "",
    "open": "2026-11-23",
    "openText": "2026.11.23.(월)",
@@ -42,7 +57,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184720"
   },
   {
-   "no": 7746,
+   "no": 7701,
    "org": "성도고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -57,7 +72,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184684"
   },
   {
-   "no": 7745,
+   "no": 7700,
    "org": "삼성여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -72,7 +87,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184657"
   },
   {
-   "no": 7740,
+   "no": 7695,
    "org": "해연여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -87,7 +102,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184606"
   },
   {
-   "no": 7739,
+   "no": 7694,
    "org": "대동고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -102,7 +117,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184596"
   },
   {
-   "no": 7738,
+   "no": 7693,
    "org": "성일여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -117,7 +132,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184581"
   },
   {
-   "no": 7735,
+   "no": 7690,
    "org": "삼성여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -132,7 +147,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184435"
   },
   {
-   "no": 7734,
+   "no": 7689,
    "org": "성모여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -147,7 +162,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184429"
   },
   {
-   "no": 7732,
+   "no": 7687,
    "org": "부산수영중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -162,7 +177,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184319"
   },
   {
-   "no": 7731,
+   "no": 7686,
    "org": "남산고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -177,7 +192,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184311"
   },
   {
-   "no": 7730,
+   "no": 7685,
    "org": "동래고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -192,7 +207,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184273"
   },
   {
-   "no": 7729,
+   "no": 7684,
    "org": "양정고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -207,7 +222,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184258"
   },
   {
-   "no": 7728,
+   "no": 7683,
    "org": "부산센텀여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -222,7 +237,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184221"
   },
   {
-   "no": 7727,
+   "no": 7682,
    "org": "경남고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -237,7 +252,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184182"
   },
   {
-   "no": 7726,
+   "no": 7681,
    "org": "명호고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -252,7 +267,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184173"
   },
   {
-   "no": 7725,
+   "no": 7680,
    "org": "해동고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -267,7 +282,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1184137"
   },
   {
-   "no": 7724,
+   "no": 7679,
    "org": "부산장안고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -282,7 +297,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1183973"
   },
   {
-   "no": 7723,
+   "no": 7678,
    "org": "부산진여자중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -297,7 +312,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1183765"
   },
   {
-   "no": 7721,
+   "no": 7676,
    "org": "대광고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -312,7 +327,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1183219"
   },
   {
-   "no": 7720,
+   "no": 7675,
    "org": "덕문여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -327,7 +342,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1183198"
   },
   {
-   "no": 7719,
+   "no": 7674,
    "org": "일광중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -342,7 +357,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1183185"
   },
   {
-   "no": 7715,
+   "no": 7670,
    "org": "일광중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -357,7 +372,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182874"
   },
   {
-   "no": 7714,
+   "no": 7669,
    "org": "금사중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -372,7 +387,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182866"
   },
   {
-   "no": 7712,
+   "no": 7667,
    "org": "덕문고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -387,7 +402,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182767"
   },
   {
-   "no": 7711,
+   "no": 7666,
    "org": "사직여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -402,7 +417,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182701"
   },
   {
-   "no": 7709,
+   "no": 7664,
    "org": "성모여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -417,7 +432,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182687"
   },
   {
-   "no": 7708,
+   "no": 7663,
    "org": "삼성여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -432,7 +447,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182678"
   },
   {
-   "no": 7707,
+   "no": 7662,
    "org": "동아공업고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -447,7 +462,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182634"
   },
   {
-   "no": 7706,
+   "no": 7661,
    "org": "동아공업고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -462,7 +477,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182633"
   },
   {
-   "no": 7705,
+   "no": 7660,
    "org": "부산센텀여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -477,7 +492,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182623"
   },
   {
-   "no": 7703,
+   "no": 7658,
    "org": "성도고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -492,7 +507,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182521"
   },
   {
-   "no": 7702,
+   "no": 7657,
    "org": "부산센텀여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -507,7 +522,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182513"
   },
   {
-   "no": 7698,
+   "no": 7653,
    "org": "배정미래고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -522,7 +537,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182493"
   },
   {
-   "no": 7697,
+   "no": 7652,
    "org": "동천고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -537,7 +552,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182492"
   },
   {
-   "no": 7696,
+   "no": 7651,
    "org": "동천고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -552,7 +567,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182489"
   },
   {
-   "no": 7695,
+   "no": 7650,
    "org": "동천고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -567,7 +582,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182488"
   },
   {
-   "no": 7694,
+   "no": 7649,
    "org": "동천고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -582,7 +597,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182486"
   },
   {
-   "no": 7692,
+   "no": 7647,
    "org": "성일여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -597,7 +612,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182448"
   },
   {
-   "no": 7691,
+   "no": 7646,
    "org": "삼성여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -612,7 +627,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182433"
   },
   {
-   "no": 7690,
+   "no": 7645,
    "org": "남산고등확교",
    "cat": 2,
    "type": "학교입찰",
@@ -627,7 +642,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182393"
   },
   {
-   "no": 7688,
+   "no": 7643,
    "org": "부산장안고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -642,7 +657,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182195"
   },
   {
-   "no": 7686,
+   "no": 7641,
    "org": "성모여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -657,7 +672,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182171"
   },
   {
-   "no": 7685,
+   "no": 7640,
    "org": "감만중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -672,7 +687,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182135"
   },
   {
-   "no": 7684,
+   "no": 7639,
    "org": "해동고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -687,7 +702,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182127"
   },
   {
-   "no": 7683,
+   "no": 7638,
    "org": "부산진여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -702,7 +717,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182119"
   },
   {
-   "no": 7682,
+   "no": 7637,
    "org": "부산센텀여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -717,7 +732,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182118"
   },
   {
-   "no": 7681,
+   "no": 7636,
    "org": "명호고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -732,7 +747,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182114"
   },
   {
-   "no": 7680,
+   "no": 7635,
    "org": "남산고등학교 11월 급식 식재료 구매 수의계약 안내공고 알림",
    "cat": 2,
    "type": "학교입찰",
@@ -747,7 +762,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182083"
   },
   {
-   "no": 7679,
+   "no": 7634,
    "org": "양정고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -762,7 +777,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182066"
   },
   {
-   "no": 7678,
+   "no": 7633,
    "org": "해연여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -777,7 +792,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1182065"
   },
   {
-   "no": 7676,
+   "no": 7631,
    "org": "해연여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -792,7 +807,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181974"
   },
   {
-   "no": 7675,
+   "no": 7630,
    "org": "대덕여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -807,7 +822,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181908"
   },
   {
-   "no": 7674,
+   "no": 7629,
    "org": "경남고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -822,7 +837,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181735"
   },
   {
-   "no": 7673,
+   "no": 7628,
    "org": "사상고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -837,7 +852,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181710"
   },
   {
-   "no": 7672,
+   "no": 7627,
    "org": "분포고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -852,7 +867,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181597"
   },
   {
-   "no": 7670,
+   "no": 7625,
    "org": "동평여자중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -867,7 +882,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181542"
   },
   {
-   "no": 7667,
+   "no": 7622,
    "org": "경혜여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -882,7 +897,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181292"
   },
   {
-   "no": 7666,
+   "no": 7621,
    "org": "경남고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -897,7 +912,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181089"
   },
   {
-   "no": 7665,
+   "no": 7620,
    "org": "혜화여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -912,7 +927,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1181033"
   },
   {
-   "no": 7664,
+   "no": 7619,
    "org": "동평여자중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -927,7 +942,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180924"
   },
   {
-   "no": 7662,
+   "no": 7617,
    "org": "동주여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -942,7 +957,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180899"
   },
   {
-   "no": 7661,
+   "no": 7616,
    "org": "동래고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -957,7 +972,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180813"
   },
   {
-   "no": 7660,
+   "no": 7615,
    "org": "성모여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -972,7 +987,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180804"
   },
   {
-   "no": 7657,
+   "no": 7612,
    "org": "남산고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -987,7 +1002,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180730"
   },
   {
-   "no": 7655,
+   "no": 7610,
    "org": "삼성여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1002,7 +1017,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180685"
   },
   {
-   "no": 7652,
+   "no": 7607,
    "org": "대동고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1017,7 +1032,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180571"
   },
   {
-   "no": 7651,
+   "no": 7606,
    "org": "부산국제고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1032,7 +1047,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180567"
   },
   {
-   "no": 7649,
+   "no": 7604,
    "org": "경혜여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1047,7 +1062,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180547"
   },
   {
-   "no": 7648,
+   "no": 7603,
    "org": "성일여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1062,7 +1077,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180543"
   },
   {
-   "no": 7647,
+   "no": 7602,
    "org": "삼성여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1077,7 +1092,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180440"
   },
   {
-   "no": 7646,
+   "no": 7601,
    "org": "덕원중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1092,7 +1107,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180423"
   },
   {
-   "no": 7645,
+   "no": 7600,
    "org": "남산고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1107,7 +1122,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180382"
   },
   {
-   "no": 7644,
+   "no": 7599,
    "org": "해동고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1122,7 +1137,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180374"
   },
   {
-   "no": 7643,
+   "no": 7598,
    "org": "성모여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1137,7 +1152,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180361"
   },
   {
-   "no": 7642,
+   "no": 7597,
    "org": "부산남고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1152,7 +1167,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180357"
   },
   {
-   "no": 7641,
+   "no": 7596,
    "org": "부산센텀여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1167,7 +1182,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180264"
   },
   {
-   "no": 7640,
+   "no": 7595,
    "org": "명호고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1182,7 +1197,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180261"
   },
   {
-   "no": 7639,
+   "no": 7594,
    "org": "양정고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1197,7 +1212,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180236"
   },
   {
-   "no": 7638,
+   "no": 7593,
    "org": "해연여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1212,7 +1227,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180202"
   },
   {
-   "no": 7636,
+   "no": 7591,
    "org": "부산진여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1227,7 +1242,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180194"
   },
   {
-   "no": 7634,
+   "no": 7589,
    "org": "경혜여자고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1242,7 +1257,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1180090"
   },
   {
-   "no": 7633,
+   "no": 7588,
    "org": "영남중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1257,7 +1272,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179947"
   },
   {
-   "no": 7632,
+   "no": 7587,
    "org": "동해중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1272,7 +1287,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179822"
   },
   {
-   "no": 7629,
+   "no": 7584,
    "org": "부산해군과학기술고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1287,7 +1302,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179295"
   },
   {
-   "no": 7628,
+   "no": 7583,
    "org": "부산해군과학기술고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1302,7 +1317,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179293"
   },
   {
-   "no": 7627,
+   "no": 7582,
    "org": "오션중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1317,7 +1332,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179240"
   },
   {
-   "no": 7626,
+   "no": 7581,
    "org": "오션중학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1332,7 +1347,7 @@ window.PEN_BIDS = {
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179204"
   },
   {
-   "no": 7625,
+   "no": 7580,
    "org": "부산장안고등학교",
    "cat": 2,
    "type": "학교입찰",
@@ -1345,66 +1360,6 @@ window.PEN_BIDS = {
    "price": null,
    "priceNote": "",
    "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179186"
-  },
-  {
-   "no": 7624,
-   "org": "송도중학교",
-   "cat": 2,
-   "type": "학교입찰",
-   "status": "",
-   "posted": "2026-08-31",
-   "title": "송도중학교 교복(동복·하복) 학교주관구매 입찰공고",
-   "award": "",
-   "open": "2026-08-26",
-   "openText": "2026.8.26.",
-   "price": null,
-   "priceNote": "",
-   "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179096"
-  },
-  {
-   "no": 7622,
-   "org": "동주여자고등학교",
-   "cat": 2,
-   "type": "학교입찰",
-   "status": "",
-   "posted": "2026-08-31",
-   "title": "2027학년도 동주여자고등학교 신입생 교복[동복•하복(생활복)] 학교주관 구매 입찰 공고",
-   "award": "",
-   "open": "2026-09-09",
-   "openText": "2026.09.07(월) 09:00 ~ 2026.09.09.(수) 16:00",
-   "price": null,
-   "priceNote": "",
-   "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1179035"
-  },
-  {
-   "no": 7621,
-   "org": "영남중학교",
-   "cat": 2,
-   "type": "학교입찰",
-   "status": "",
-   "posted": "2026-08-28",
-   "title": "영남중학교 구내방송장치 외 1종 매각 전자입찰 공고",
-   "award": "",
-   "open": "2026-09-03",
-   "openText": "2026.8.28. ~ 2026.9.3. 14시까지",
-   "price": null,
-   "priceNote": "",
-   "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1178993"
-  },
-  {
-   "no": 7619,
-   "org": "삼성여자고등학교",
-   "cat": 2,
-   "type": "학교입찰",
-   "status": "",
-   "posted": "2026-08-28",
-   "title": "삼성여자고등학교 2026년 9월 학교급식 납품업체 현황입니다.",
-   "award": "",
-   "open": "2026-08-25",
-   "openText": "2026.8.25",
-   "price": null,
-   "priceNote": "",
-   "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30514&bbsId=2407&nttSn=1178945"
   }
  ]
 };
