@@ -4,24 +4,24 @@ window.OFC_BIDS = {
  "url": "https://home.pen.go.kr/nambu/main.do",
  "license": "공개 게시판의 제목·기관·입찰일시·등록일·원문 링크만 담음(급식 식재료·결과 안내 제외). 내용은 반드시 원문에서 확인",
  "period": {
-  "from": "2026-11-02",
-  "to": "2026-11-26"
+  "from": "2026-11-05",
+  "to": "2026-12-02"
  },
  "updateNote": "수집할 때마다 갱신",
- "fetched": "2026-11-30",
+ "fetched": "2026-12-04",
  "per": {
   "서부·학교입찰정보": {
-   "scanned": 7,
-   "kept": 0,
+   "scanned": 8,
+   "kept": 1,
    "pages": 2
   },
   "남부·교육청입찰": {
-   "scanned": 17,
-   "kept": 17,
-   "pages": 3
+   "scanned": 24,
+   "kept": 24,
+   "pages": 4
   },
   "남부·학교입찰": {
-   "scanned": 33,
+   "scanned": 34,
    "kept": 2,
    "pages": 5
   },
@@ -31,13 +31,13 @@ window.OFC_BIDS = {
    "pages": 1
   },
   "북부·학교입찰공고": {
-   "scanned": 29,
-   "kept": 2,
+   "scanned": 28,
+   "kept": 1,
    "pages": 4
   },
   "동래·학교 입찰공고": {
-   "scanned": 18,
-   "kept": 3,
+   "scanned": 19,
+   "kept": 4,
    "pages": 3
   },
   "해운대·교육지원청 입찰공고": {
@@ -46,8 +46,8 @@ window.OFC_BIDS = {
    "pages": 1
   },
   "해운대·학교 입찰공고": {
-   "scanned": 33,
-   "kept": 6,
+   "scanned": 35,
+   "kept": 7,
    "pages": 5
   }
  },
@@ -58,7 +58,232 @@ window.OFC_BIDS = {
  "failed": {},
  "rows": [
   {
-   "no": "1015",
+   "no": "1123",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 학교입찰",
+   "status": "",
+   "posted": "2026-12-02",
+   "title": "대천초등학교 화장실 화변기 교체공사 소액수의 견적제출 공고",
+   "award": "",
+   "open": "2026-12-02",
+   "openText": "2026/12/02 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11866&bbsId=3991&nttSn=1047666"
+  },
+  {
+   "no": "452",
+   "org": "부산서부교육지원청",
+   "cat": 2,
+   "type": "서부교육지원청 학교입찰",
+   "status": "",
+   "posted": "2026-12-02",
+   "title": "2027학년도 대동중학교 2학년 수학여행 위탁 용역 입찰 공고",
+   "award": "",
+   "open": "2026-12-02",
+   "openText": "2026/12/02 14:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/seobu/na/ntt/selectNttInfo.do?mi=9487&bbsId=3989&nttSn=1047578"
+  },
+  {
+   "no": "3385",
+   "org": "장안중학교",
+   "cat": 2,
+   "type": "해운대교육지원청 학교입찰",
+   "status": "",
+   "posted": "2026-12-01",
+   "title": "[공고]2027학년도 장안중학교 2학년 숙박형 수학여행 위탁용역 입찰 공고",
+   "award": "",
+   "open": null,
+   "openText": "",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/haeundae/na/ntt/selectNttInfo.do?mi=11328&bbsId=3536&nttSn=1047338"
+  },
+  {
+   "no": "1039",
+   "org": "부곡초등학교",
+   "cat": 2,
+   "type": "동래교육지원청 학교입찰",
+   "status": "",
+   "posted": "2026-12-01",
+   "title": "부곡초 화변기 교체공사 2인 이상 견적 제출 안내 공고",
+   "award": "",
+   "open": null,
+   "openText": "",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/dongnae/na/ntt/selectNttInfo.do?mi=11262&bbsId=3632&nttSn=1047382"
+  },
+  {
+   "no": "992",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-12-01",
+   "title": "부산중학교 공간재구조화 기계설비공사 건설재해예방 기술지도용역",
+   "award": "",
+   "open": "2026-12-07",
+   "openText": "2026/12/07 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047367"
+  },
+  {
+   "no": "993",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-12-01",
+   "title": "부산국제중고등학교 기숙사 소방시설 건축공사 건설재해예방 기술지도용역",
+   "award": "",
+   "open": "2026-12-07",
+   "openText": "2026/12/07 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047368"
+  },
+  {
+   "no": "994",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-12-01",
+   "title": "성남초등학교 공간재구조화 교사개축 기계설비공사 건설재해예방 기술지도용역",
+   "award": "",
+   "open": "2026-12-07",
+   "openText": "2026/12/07 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047370"
+  },
+  {
+   "no": "995",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-12-01",
+   "title": "개성고등학교 화장실개량 및 기타 기계설비공사 건설재해예방 기술지도용역",
+   "award": "",
+   "open": "2026-12-07",
+   "openText": "2026/12/07 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047371"
+  },
+  {
+   "no": "1038",
+   "org": "서동초등학교",
+   "cat": 2,
+   "type": "동래교육지원청 학교입찰",
+   "status": "",
+   "posted": "2026-11-30",
+   "title": "서동초등학교 체육활동 여건개선(체육실) 및 화변기 등 교체 공사 수의계약 안내 공고",
+   "award": "",
+   "open": null,
+   "openText": "",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/dongnae/na/ntt/selectNttInfo.do?mi=11262&bbsId=3632&nttSn=1047236"
+  },
+  {
+   "no": "986",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-11-30",
+   "title": "부산국제중고등학교 기숙사 스프링클러설치 소방공사 감리용역(계속비 총괄)",
+   "award": "",
+   "open": "2026-12-04",
+   "openText": "2026/12/04 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047250"
+  },
+  {
+   "no": "987",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-11-30",
+   "title": "개성고등학교 화장실개량 및 기타 기계설비공사(긴급)(계속비 총괄)",
+   "award": "",
+   "open": "2026-12-07",
+   "openText": "2026/12/07 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047252"
+  },
+  {
+   "no": "988",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-11-30",
+   "title": "부산국제중고등학교 기숙사 소방시설 건축공사(긴급)(계속비 총괄)",
+   "award": "",
+   "open": "2026-12-07",
+   "openText": "2026/12/07 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047253"
+  },
+  {
+   "no": "989",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-11-30",
+   "title": "성남초등학교 공간재구조화 교사개축 정보통신공사(긴급)(계속비 총괄)",
+   "award": "",
+   "open": "2026-12-07",
+   "openText": "2026/12/07 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047254"
+  },
+  {
+   "no": "990",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-11-30",
+   "title": "성남초등학교 공간재구조화 교사개축 소방공사(긴급)(계속비 총괄)",
+   "award": "",
+   "open": "2026-12-08",
+   "openText": "2026/12/08 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047255"
+  },
+  {
+   "no": "991",
+   "org": "부산남부교육지원청",
+   "cat": 2,
+   "type": "남부교육지원청 입찰공고",
+   "status": "",
+   "posted": "2026-11-30",
+   "title": "성남초등학교 공간재구조화 교사개축 전기공사(긴급)(계속비 총괄)",
+   "award": "",
+   "open": "2026-12-08",
+   "openText": "2026/12/08 11:00",
+   "price": null,
+   "priceNote": "",
+   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1047256"
+  },
+  {
+   "no": "985",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -73,7 +298,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1046830"
   },
   {
-   "no": "4073",
+   "no": "4062",
    "org": "남명유치원",
    "cat": 2,
    "type": "북부교육지원청 학교입찰",
@@ -88,7 +313,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/bukbu/na/ntt/selectNttInfo.do?mi=12815&bbsId=3722&nttSn=1046706"
   },
   {
-   "no": "1013",
+   "no": "983",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -103,7 +328,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1046497"
   },
   {
-   "no": "1014",
+   "no": "984",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -118,7 +343,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1046498"
   },
   {
-   "no": "3379",
+   "no": "3373",
    "org": "신정초등학교",
    "cat": 2,
    "type": "해운대교육지원청 학교입찰",
@@ -148,7 +373,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/dongnae/na/ntt/selectNttInfo.do?mi=11262&bbsId=3632&nttSn=1046389"
   },
   {
-   "no": "3371",
+   "no": "3365",
    "org": "동수영중학교",
    "cat": 2,
    "type": "해운대교육지원청 학교입찰",
@@ -163,7 +388,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/haeundae/na/ntt/selectNttInfo.do?mi=11328&bbsId=3536&nttSn=1046188"
   },
   {
-   "no": "1012",
+   "no": "982",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -178,7 +403,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1046191"
   },
   {
-   "no": "1011",
+   "no": "981",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -193,7 +418,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045961"
   },
   {
-   "no": "3360",
+   "no": "3354",
    "org": "일광초등학교",
    "cat": 2,
    "type": "해운대교육지원청 학교입찰",
@@ -208,7 +433,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/haeundae/na/ntt/selectNttInfo.do?mi=11328&bbsId=3536&nttSn=1045772"
   },
   {
-   "no": "3363",
+   "no": "3357",
    "org": "부산수영중학교",
    "cat": 2,
    "type": "해운대교육지원청 학교입찰",
@@ -223,7 +448,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/haeundae/na/ntt/selectNttInfo.do?mi=11328&bbsId=3536&nttSn=1045836"
   },
   {
-   "no": "1003",
+   "no": "973",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -238,7 +463,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045768"
   },
   {
-   "no": "1004",
+   "no": "974",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -253,7 +478,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045769"
   },
   {
-   "no": "1005",
+   "no": "975",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -268,7 +493,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045770"
   },
   {
-   "no": "1006",
+   "no": "976",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -283,7 +508,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045771"
   },
   {
-   "no": "1007",
+   "no": "977",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -298,7 +523,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045809"
   },
   {
-   "no": "1008",
+   "no": "978",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -313,7 +538,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045810"
   },
   {
-   "no": "1009",
+   "no": "979",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -328,7 +553,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045811"
   },
   {
-   "no": "1010",
+   "no": "980",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -343,7 +568,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045812"
   },
   {
-   "no": "1002",
+   "no": "972",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 입찰공고",
@@ -358,7 +583,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1045549"
   },
   {
-   "no": "3359",
+   "no": "3353",
    "org": "송수초등학교",
    "cat": 2,
    "type": "해운대교육지원청 학교입찰",
@@ -388,7 +613,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/dongnae/na/ntt/selectNttInfo.do?mi=11262&bbsId=3632&nttSn=1045424"
   },
   {
-   "no": "1093",
+   "no": "1091",
    "org": "부산남부교육지원청",
    "cat": 2,
    "type": "남부교육지원청 학교입찰",
@@ -403,7 +628,7 @@ window.OFC_BIDS = {
    "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11866&bbsId=3991&nttSn=1045500"
   },
   {
-   "no": "3358",
+   "no": "3352",
    "org": "장산중학교",
    "cat": 2,
    "type": "해운대교육지원청 학교입찰",
@@ -416,96 +641,6 @@ window.OFC_BIDS = {
    "price": null,
    "priceNote": "",
    "url": "https://home.pen.go.kr/haeundae/na/ntt/selectNttInfo.do?mi=11328&bbsId=3536&nttSn=1045120"
-  },
-  {
-   "no": "1020",
-   "org": "남일중학교",
-   "cat": 2,
-   "type": "동래교육지원청 학교입찰",
-   "status": "",
-   "posted": "2026-11-03",
-   "title": "2027학년도 남일중학교 2학년 수학여행, 3학년 현장체험학습 차량 임차 용역 소액수의 견적 제출 공고",
-   "award": "",
-   "open": null,
-   "openText": "",
-   "price": null,
-   "priceNote": "",
-   "url": "https://home.pen.go.kr/dongnae/na/ntt/selectNttInfo.do?mi=11262&bbsId=3632&nttSn=1044765"
-  },
-  {
-   "no": "1091",
-   "org": "부산남부교육지원청",
-   "cat": 2,
-   "type": "남부교육지원청 학교입찰",
-   "status": "",
-   "posted": "2026-11-03",
-   "title": "덕명여자중학교 2학년 현장체험학습 용역 입찰공고",
-   "award": "",
-   "open": "2026-11-03",
-   "openText": "2026/11/03 13:10",
-   "price": null,
-   "priceNote": "",
-   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11866&bbsId=3991&nttSn=1044839"
-  },
-  {
-   "no": "999",
-   "org": "부산남부교육지원청",
-   "cat": 2,
-   "type": "남부교육지원청 입찰공고",
-   "status": "",
-   "posted": "2026-11-03",
-   "title": "오륙도초등학교 등 4교(양정초, 가야초, 범일초) 태양광발전설비 전기공사 건설재해예방 기술지도용역",
-   "award": "",
-   "open": "2026-11-09",
-   "openText": "2026/11/09 11:00",
-   "price": null,
-   "priceNote": "",
-   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1044812"
-  },
-  {
-   "no": "1000",
-   "org": "부산남부교육지원청",
-   "cat": 2,
-   "type": "남부교육지원청 입찰공고",
-   "status": "",
-   "posted": "2026-11-03",
-   "title": "오륙도초등학교 등 2교(양정초) 태양광발전설비 전기공사",
-   "award": "",
-   "open": "2026-11-09",
-   "openText": "2026/11/09 11:00",
-   "price": null,
-   "priceNote": "",
-   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1044816"
-  },
-  {
-   "no": "1001",
-   "org": "부산남부교육지원청",
-   "cat": 2,
-   "type": "남부교육지원청 입찰공고",
-   "status": "",
-   "posted": "2026-11-03",
-   "title": "가야초등학교 등 2교(범일초) 태양광발전설비 전기공사",
-   "award": "",
-   "open": "2026-11-09",
-   "openText": "2026/11/09 11:00",
-   "price": null,
-   "priceNote": "",
-   "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttInfo.do?mi=11864&bbsId=3990&nttSn=1044817"
-  },
-  {
-   "no": "4052",
-   "org": "명호중학교",
-   "cat": 2,
-   "type": "북부교육지원청 학교입찰",
-   "status": "",
-   "posted": "2026-11-02",
-   "title": "2027학년도 명호중학교 신입생 체육복(동복, 하복) 학교주관구매 개찰 알림",
-   "award": "",
-   "open": null,
-   "openText": "",
-   "price": null,
-   "priceNote": "",
-   "url": "https://home.pen.go.kr/bukbu/na/ntt/selectNttInfo.do?mi=12815&bbsId=3722&nttSn=1044689"
   }
  ]
 };
